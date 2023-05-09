@@ -13,7 +13,7 @@ Welcome to the Homepage-Front-R2 wiki!
 ```
 
 # 📋신규 참여자를 위한 가이드
-- [개발자 가이드]()
+- [개발자 가이드](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [기획자 가이드]()
 - [디자이너 가이드]()
 
