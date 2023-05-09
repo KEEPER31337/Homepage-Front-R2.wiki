@@ -19,7 +19,7 @@ Welcome to the Homepage-Front-R2 wiki!
 
 # 📜개발 문서
 - [API 명세](http://13.209.6.87:8081/docs/keeper.html)(5/9 기준 서버가 닫힌 상태)
-- [개발 컨벤션]()
+- [개발 컨벤션](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # 기술 문서
 - [React 기초]()
