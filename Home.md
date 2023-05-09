@@ -1,6 +1,6 @@
 Welcome to the Homepage-Front-R2 wiki!
 
-# 프로젝트 소개
+# ✨프로젝트 소개
 - [Github](https://github.com/KEEPER31337/Homepage-Front-R2)
 - [슬랙 채널]()
 - [노션 페이지]()
@@ -21,7 +21,7 @@ Welcome to the Homepage-Front-R2 wiki!
 - [API 명세](http://13.209.6.87:8081/docs/keeper.html)(5/9 기준 서버가 닫힌 상태)
 - [개발 컨벤션](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-# 기술 문서
+# ⚙️기술 문서
 - [React 기초]()
 - [Recoil 기초]()
 - [Jest 기초]()
