@@ -5,7 +5,7 @@ Welcome to the Homepage-Front-R2 wiki!
 - [슬랙 채널]()
 - [노션 페이지]()
 - [Figma(디자인)](https://www.figma.com/file/yS8Jx2zQCPlOxaiPAVwrKk/KEEPER-R2-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=8-2&t=C2NLXBHZXr8JDuG7-0)
-- [프로젝트 진행 방식]()
+- [프로젝트 진행 방식](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
 
 ```markdown
 🔆 회의 일정
