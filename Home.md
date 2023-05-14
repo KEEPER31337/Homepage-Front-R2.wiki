@@ -2,8 +2,8 @@ Welcome to the Homepage-Front-R2 wiki!
 
 # ✨프로젝트 소개
 - [Github](https://github.com/KEEPER31337/Homepage-Front-R2)
-- [Slack 가이드]()
-- [Notion 가이드]()
+- Slack 가이드
+- Notion 가이드
 - [Figma(디자인)](https://www.figma.com/file/yS8Jx2zQCPlOxaiPAVwrKk/KEEPER-R2-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=8-2&t=C2NLXBHZXr8JDuG7-0)
 - [프로젝트 진행 방식](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
 
@@ -15,17 +15,17 @@ Welcome to the Homepage-Front-R2 wiki!
 
 # 📋신규 참여자를 위한 가이드
 - [개발자 가이드](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EA%B0%80%EC%9D%B4%EB%93%9C)
-- [기획자 가이드]()
-- [디자이너 가이드]()
+- 기획자 가이드
+- 디자이너 가이드
 
 # 📜개발 문서
-- [API 명세](http://13.209.6.87:8081/docs/keeper.html)(5/9 기준 서버가 닫힌 상태)
+- [API 명세](http://13.209.6.87:8081/docs/keeper.html)
 - [개발 컨벤션](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # ⚙️기술 문서
-- [React 기초]()
-- [Recoil 기초]()
-- [Jest 기초]()
+- React 기초
+- Recoil 기초
+- Jest 기초
 
 # 🗣️협업
-- [Slack 이용 규칙]()
+- Slack 이용 규칙
