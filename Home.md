@@ -8,6 +8,7 @@ Welcome to the Homepage-Front-R2 wiki!
 - [프로젝트 진행 방식](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
 - 프로젝트 공통 결정 사항
     - [홈페이지 카테고리 분류](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%B6%84%EB%A5%98)
+    - [색상 팔레트](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%EC%83%89%EC%83%81-%ED%8C%94%EB%A0%88%ED%8A%B8)
     - [폰트](https://github.com/KEEPER31337/Homepage-Front-R2/wiki/%ED%8F%B0%ED%8A%B8)
 
 ```markdown
